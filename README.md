@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Tam Do Minh (@TamDoMinh1)
 
-<!--
-**TamDoMinh1/TamDoMinh1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 AI Engineer | Computer Vision Researcher | AI Automation Engineer
+### Talent Edge Vietnam | AI Engineer RainScales
 
-Here are some ideas to get you started:
+I'm an AI Engineer and Computer Vision Researcher currently based in Ho Chi Minh City, Vietnam. I have experience working with AI Automation at Talent Edge Vietnam and as an AI Engineer at RainScales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Ho Chi Minh City, Vietnam
+- 🎓 HCMUT / AI Research
+- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/tam-do-minh/)
+
+## 🛠 Skills & Interests
+- **Artificial Intelligence**
+- **Computer Vision**
+- **AI Automation**
+- **Research & Development**
+
+---
+
+*This profile was automatically generated based on my GitHub bio.*
